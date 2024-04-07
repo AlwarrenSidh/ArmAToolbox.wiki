@@ -15,3 +15,7 @@ A: Check the output window (In Blender, "Window -> Toggle System Console") and s
 **Q: My model comes out YUUUUGE**
 
 A: This shouldn't happen anymore with the latest versions, since the newer versions automatically apply all transforms when exporting. You can manually apply (CTRL-A -> Apply All) all transforms
+
+**Q: I downloaded the repository but cannot install it**
+
+A: DO NOT download the repository itself unless you know what you are doing. Download an archive from the releases instead. The Armatoolbox-master CANNOT be installed direktly. If you insist on doing this, unpack the archive somewhere and zip up the Armatoolbox folder inside it, and use that for installation. 
